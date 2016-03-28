@@ -1,4 +1,4 @@
-Welcome to the oocgcm wiki!
+### oocgcm wiki pages
 
 This is where we discuss the design and the future evolutions of oocgcm library. 
 
