@@ -14,6 +14,5 @@
  - [ ] chunk with xarrays (is there a map overlap method ?)
  - [ ] a clean procedure for rechunking dask grids
  - [ ] specification of boundary conditions with d_i, d_j 
-
 ### Open questions
  - [ ] dealing with 2D versus 3D grids 
