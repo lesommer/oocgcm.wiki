@@ -16,3 +16,6 @@
 
 #### Open questions
  - [ ] dealing with 2D versus 3D grids 
+ - [ ] remove numpy grids and keep only dask grids ?
+ - [ ] dask array from files instead of from arrays ? 
+ - [ ] ambiguity between grid arrays and input/output arrays ?  
