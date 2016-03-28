@@ -1,13 +1,13 @@
-# The making of `modelgrids.py`
+## The making of `modelgrids.py`
 
 
-## Purpose
+### Purpose of the submodule
 
 
-## General rules
+### General rules of coding
 
 
-## Todo list
+### Todo list
 
- - [] allow the used to specify the dtype of numy arrays
+ - [ ] allow the used to specify the dtype of numy arrays
 
