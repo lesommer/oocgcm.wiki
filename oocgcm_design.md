@@ -2,11 +2,12 @@
 
 #### Existing submodules
 
- - `modelgrids`: deals with operations that require information on the grid 
+ - `modelgrids`: deals with operations that require information on the grid
        - differential operators
        - integration on surfaces, in volumes
 
- - `datasets` : provide tools for more easily creating xarrays out of a netcdf database stored on a machine
+ - `datasets` : provide tools for more easily creating xarrays out of a netcdf
+ database stored on a machine
 
 #### Other methods to organize
  - a module with the time filters
