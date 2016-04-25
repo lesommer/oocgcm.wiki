@@ -3,21 +3,28 @@
 #### Purpose of the submodule
 - same as PyDom.gridutils
 
-#### General rules of coding
- - output arrays should have the same type as input arrays whenever possible
- (numpy array, masked array, xarray.array, dask. array)
+
+#### Notes : 
+ - xarrays will have standart names following : http://pycomodo.forge.imag.fr/norm.html
+ - the grid placement of a given xarray.DataArray is therefore known. 
+ - grid placements will be checked by the methods (implemented with decorators?)
+ - keep a 2D grid version and a 3D grid version. 
+ - the methods (grad, div, integrate  etc...) will return xarray.DataArray with appropriate standart names.
+ - this will be implemented with decorators 
+ - time dependent vertical metrics should be supported.
 
 #### Todo list
 
  - [ ] allow the used to specify the dtype of numpy arrays
  - [ ] clean method for infering the shape of the grids
  - [x] chunk with xarrays (is there a map overlap method ?)
- - [ ] pbm with speed of executing with xarray grids
+ - [x] pbm with speed of executing with xarray grids
  - [ ] a clean procedure for rechunking dask grids
- - [ ]Â specification of boundary conditions with d_i and d_j
+ - [x] a specification of boundary conditions with d_i and d_j :not needed
 
 #### Open questions
- - [ ] dealing with 2D versus 3D grids
- - [ ] remove numpy grids and keep only dask grids ?
- - [ ]Â dask array from files instead of from arrays ?
- - [ ]Â ambiguity between grid arrays and input/output arrays ?  
+ - [x] dealing with 2D versus 3D grids
+ - [x] remove numpy grids and keep only dask grids ? : use xarray
+ - [x] dask array from files instead of from arrays ? : use array
+ - [ ] ambiguity between grid arrays and input/output arrays ?  
+ - [  ] should output arrays  have the same type as input arrays whenever possible (numpy array, masked array, xarray.array, dask. array) ? 
