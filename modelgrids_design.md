@@ -12,6 +12,7 @@
  - the methods (grad, div, integrate  etc...) will return xarray.DataArray with appropriate standart names.
  - this will be implemented with decorators 
  - time dependent vertical metrics should be supported.
+ - spatial intergration should be performed with (where)[http://xarray.pydata.org/en/stable/indexing.html#masking-with-where]
 
 #### Todo list
 
