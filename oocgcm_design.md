@@ -16,7 +16,9 @@
  - `stdnames`: dictionnaries for converting variable names to [cf standart name](http://cfconventions.org/standard-names.html) or [comodo standart names](http://pycomodo.forge.imag.fr/stdnames.html#stdnames-label), see also nemo2comodo.bash
 
 #### Other methods to organize
+ - a module for equation of state related methods.
  - a module with the time filters (with rolling ?)
+ - a module with interpolation, regridding and coarsening tools
  - a module with the spatial filters
  - a module with the combined space-time analyses (inc. eofs)
  - a folder with examples : .py and .pynb 
