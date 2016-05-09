@@ -1,4 +1,4 @@
-### The making of `grids`
+### The making of `grids` modules
 
 #### Purpose of the submodule
 - same as PyDom.gridutils

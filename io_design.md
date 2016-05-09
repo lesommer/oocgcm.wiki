@@ -1,4 +1,4 @@
-### The making of `datasets.py`
+### The making of `io` modules
 
 #### Purpose of the submodule
  - simplify the creation of xarray datarray from datasets 
