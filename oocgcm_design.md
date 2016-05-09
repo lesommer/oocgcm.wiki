@@ -2,12 +2,12 @@
 
 #### Existing submodules
 
- - `modelgrids`: tools for all the operations that require information on the
+ - `grids`: tools for all the operations that require information on the
  grid
        - differential operators
        - integration on surfaces, in volumes
 
- - `datasets` :  tools for more easily creating xarrays out of a netcdf
+ - `io` :  tools for more easily creating xarrays out of a netcdf
  database stored on a machine. This module should provide tools for building
  easily wildcards for a particular dataset (needed ?). More importantly, this
  is where we provide tools for creating comodo compliants xarray.DataArray from 
